@@ -13,7 +13,7 @@ export const HomePage = () => {
             deliver comprehensive HR solutions, and scale sustainably for long-term growth.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <a href="/services" class="bg-ai-secondary text-black px-8 py-3 rounded-lg font-semibold hover:bg-ai-accent transition-colors shadow-lg">
+            <a href="/services" class="bg-yellow-400 text-black px-8 py-3 rounded-lg font-semibold hover:bg-yellow-500 transition-colors shadow-lg">
               Explore Services
             </a>
             <a href="/contact" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-black transition-colors shadow-lg">

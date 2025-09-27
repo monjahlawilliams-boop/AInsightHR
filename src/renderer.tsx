@@ -28,19 +28,19 @@ export const renderer = jsxRenderer(({ children }) => {
         </script>
       </head>
       <body class="bg-white">
-        <nav class="bg-black shadow-lg border-b-2 border-ai-secondary">
+        <nav style="background-color: black; border-bottom: 2px solid #fbbf24;" class="shadow-lg">
           <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-16">
               <div class="flex items-center">
                 <a href="/" class="flex items-center space-x-2">
-                  <i class="fas fa-brain text-ai-secondary text-2xl"></i>
-                  <span class="font-bold text-xl text-white">AInsight</span>
+                  <i class="fas fa-brain text-2xl" style="color: #fbbf24 !important;"></i>
+                  <span class="font-bold text-xl" style="color: white !important;">AInsight</span>
                 </a>
               </div>
               <div class="flex items-center space-x-8">
-                <a href="/" class="text-white hover:text-ai-secondary transition-colors font-medium">Home</a>
-                <a href="/services" class="text-white hover:text-ai-secondary transition-colors font-medium">Services</a>
-                <a href="/contact" class="bg-ai-secondary text-black px-4 py-2 rounded-md hover:bg-ai-accent transition-colors font-semibold">Contact</a>
+                <a href="/" class="font-medium text-lg transition-colors" style="color: white !important; text-decoration: none;" onMouseOver="this.style.color='#fbbf24'" onMouseOut="this.style.color='white'">Home</a>
+                <a href="/services" class="font-medium text-lg transition-colors" style="color: white !important; text-decoration: none;" onMouseOver="this.style.color='#fbbf24'" onMouseOut="this.style.color='white'">Services</a>
+                <a href="/contact" class="px-6 py-2 rounded-md font-semibold transition-colors" style="background-color: #fbbf24 !important; color: black !important; text-decoration: none;" onMouseOver="this.style.backgroundColor='#f59e0b'" onMouseOut="this.style.backgroundColor='#fbbf24'">Contact</a>
               </div>
             </div>
           </div>
