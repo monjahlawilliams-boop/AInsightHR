@@ -38,8 +38,8 @@ export const renderer = jsxRenderer(({ children }) => {
                 </a>
               </div>
               <div class="flex items-center space-x-8">
-                <a href="/" class="text-white hover:text-ai-secondary transition-colors">Home</a>
-                <a href="/services" class="text-white hover:text-ai-secondary transition-colors">Services</a>
+                <a href="/" class="text-white hover:text-ai-secondary transition-colors font-medium">Home</a>
+                <a href="/services" class="text-white hover:text-ai-secondary transition-colors font-medium">Services</a>
                 <a href="/contact" class="bg-ai-secondary text-black px-4 py-2 rounded-md hover:bg-ai-accent transition-colors font-semibold">Contact</a>
               </div>
             </div>

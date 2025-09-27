@@ -123,7 +123,7 @@ nav a {
   transition: color 0.3s ease;
 }
 
-nav a:not(.bg-black):hover::after {
+nav a:not(.bg-ai-secondary):hover::after {
   content: '';
   position: absolute;
   width: 100%;
@@ -135,7 +135,7 @@ nav a:not(.bg-black):hover::after {
   transition: transform 0.3s ease;
 }
 
-nav a:not(.bg-black)::after {
+nav a:not(.bg-ai-secondary)::after {
   content: '';
   position: absolute;
   width: 100%;
@@ -145,6 +145,19 @@ nav a:not(.bg-black)::after {
   background-color: var(--ai-secondary);
   transform: scaleX(0);
   transition: transform 0.3s ease;
+}
+
+/* Ensure navigation text is always visible */
+nav a {
+  color: white !important;
+}
+
+nav a:hover {
+  color: var(--ai-secondary) !important;
+}
+
+nav a.bg-ai-secondary {
+  color: black !important;
 }
 
 /* Service icons animation */
