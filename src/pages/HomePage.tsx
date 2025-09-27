@@ -1,0 +1,134 @@
+export const HomePage = () => {
+  return (
+    <main>
+      {/* Hero Section */}
+      <section class="bg-gradient-to-r from-ai-blue to-ai-light text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h1 class="text-4xl md:text-6xl font-bold mb-6">
+            Transform Your Workplace with 
+            <span class="text-yellow-300"> AI-Powered HR</span>
+          </h1>
+          <p class="text-xl md:text-2xl mb-8 text-blue-100">
+            AInsight helps companies leverage cutting-edge AI tools to create more efficient workplaces 
+            and deliver comprehensive HR solutions that drive growth.
+          </p>
+          <div class="space-x-4">
+            <a href="/services" class="bg-white text-ai-blue px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+              Explore Services
+            </a>
+            <a href="/contact" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-ai-blue transition-colors">
+              Get Started
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Features Section */}
+      <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              Why Choose AInsight?
+            </h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              We combine human expertise with artificial intelligence to revolutionize how businesses manage their workforce.
+            </p>
+          </div>
+          
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="text-center p-8 bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+              <div class="w-16 h-16 bg-ai-blue rounded-full flex items-center justify-center mx-auto mb-6">
+                <i class="fas fa-robot text-white text-2xl"></i>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-900 mb-4">AI Implementation</h3>
+              <p class="text-gray-600">
+                Seamlessly integrate AI tools into your existing workflows to boost productivity and reduce manual tasks.
+              </p>
+            </div>
+
+            <div class="text-center p-8 bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+              <div class="w-16 h-16 bg-ai-blue rounded-full flex items-center justify-center mx-auto mb-6">
+                <i class="fas fa-users text-white text-2xl"></i>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-900 mb-4">HR Excellence</h3>
+              <p class="text-gray-600">
+                Comprehensive HR services from recruitment to employee development, enhanced by intelligent automation.
+              </p>
+            </div>
+
+            <div class="text-center p-8 bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+              <div class="w-16 h-16 bg-ai-blue rounded-full flex items-center justify-center mx-auto mb-6">
+                <i class="fas fa-chart-line text-white text-2xl"></i>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-900 mb-4">Data-Driven Insights</h3>
+              <p class="text-gray-600">
+                Make informed decisions with advanced analytics and AI-powered insights about your workforce.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Services Preview */}
+      <section class="bg-gray-100 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              Our Services
+            </h2>
+            <p class="text-xl text-gray-600">
+              Comprehensive AI and HR solutions tailored to your business needs
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <i class="fas fa-cogs text-ai-blue text-3xl mb-4"></i>
+              <h3 class="font-semibold text-gray-900 mb-2">Workflow Automation</h3>
+              <p class="text-gray-600 text-sm">Streamline processes with intelligent automation solutions.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <i class="fas fa-user-tie text-ai-blue text-3xl mb-4"></i>
+              <h3 class="font-semibold text-gray-900 mb-2">Talent Acquisition</h3>
+              <p class="text-gray-600 text-sm">AI-enhanced recruitment and candidate screening processes.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <i class="fas fa-graduation-cap text-ai-blue text-3xl mb-4"></i>
+              <h3 class="font-semibold text-gray-900 mb-2">Employee Training</h3>
+              <p class="text-gray-600 text-sm">Personalized learning paths powered by artificial intelligence.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <i class="fas fa-bullseye text-ai-blue text-3xl mb-4"></i>
+              <h3 class="font-semibold text-gray-900 mb-2">Performance Analytics</h3>
+              <p class="text-gray-600 text-sm">Measure and optimize employee performance with data insights.</p>
+            </div>
+          </div>
+
+          <div class="text-center mt-12">
+            <a href="/services" class="bg-ai-blue text-white px-8 py-3 rounded-lg font-semibold hover:bg-ai-dark transition-colors">
+              View All Services
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section class="bg-ai-blue text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">
+            Ready to Transform Your Workplace?
+          </h2>
+          <p class="text-xl mb-8 text-blue-100">
+            Let's discuss how AInsight can help your company leverage AI for better HR outcomes.
+          </p>
+          <a href="/contact" class="bg-white text-ai-blue px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+            Schedule a Consultation
+          </a>
+        </div>
+      </section>
+    </main>
+  )
+}
