@@ -88,7 +88,7 @@ export const ContactPage = () => {
 
                 <button 
                   type="submit" 
-                  class="w-full bg-black text-ai-secondary py-3 px-6 rounded-md font-semibold hover:bg-gray-800 transition-colors focus:ring-2 focus:ring-ai-secondary focus:ring-offset-2 border-2 border-ai-secondary"
+                  class="w-full py-3 px-6 rounded-md font-semibold transition-colors" style="background-color: black !important; color: #fbbf24 !important; border: 2px solid #fbbf24 !important;" onMouseOver="this.style.backgroundColor='#1f2937'" onMouseOut="this.style.backgroundColor='black'"
                 >
                   <i class="fas fa-paper-plane mr-2"></i>
                   Send Message

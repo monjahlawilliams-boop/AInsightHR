@@ -442,7 +442,7 @@ export const ServicesPage = () => {
           <p class="text-xl mb-8 text-gray-200">
             Let's discuss how our services can transform your organization.
           </p>
-          <a href="/contact" class="bg-ai-secondary text-black px-8 py-3 rounded-lg font-semibold hover:bg-ai-accent transition-colors">
+          <a href="/contact" class="px-8 py-3 rounded-lg font-semibold transition-colors" style="background-color: #fbbf24 !important; color: black !important; text-decoration: none;" onMouseOver="this.style.backgroundColor='#f59e0b'" onMouseOut="this.style.backgroundColor='#fbbf24'">
             Schedule a Free Consultation
           </a>
         </div>

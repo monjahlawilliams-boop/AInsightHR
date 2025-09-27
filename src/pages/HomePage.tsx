@@ -108,7 +108,7 @@ export const HomePage = () => {
           </div>
 
           <div class="text-center mt-12">
-            <a href="/services" class="bg-black text-ai-secondary px-8 py-3 rounded-lg font-semibold hover:bg-gray-800 transition-colors border-2 border-ai-secondary">
+            <a href="/services" class="px-8 py-3 rounded-lg font-semibold transition-colors" style="background-color: black !important; color: #fbbf24 !important; border: 2px solid #fbbf24 !important; text-decoration: none;" onMouseOver="this.style.backgroundColor='#1f2937'" onMouseOut="this.style.backgroundColor='black'">
               View All Services
             </a>
           </div>
@@ -124,7 +124,7 @@ export const HomePage = () => {
           <p class="text-xl mb-8 text-gray-200">
             Let's discuss how AInsight can help your company leverage AI for better HR outcomes.
           </p>
-          <a href="/contact" class="bg-ai-secondary text-black px-8 py-3 rounded-lg font-semibold hover:bg-ai-accent transition-colors">
+          <a href="/contact" class="px-8 py-3 rounded-lg font-semibold transition-colors" style="background-color: #fbbf24 !important; color: black !important; text-decoration: none;" onMouseOver="this.style.backgroundColor='#f59e0b'" onMouseOut="this.style.backgroundColor='#fbbf24'">
             Schedule a Consultation
           </a>
         </div>
