@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', function() {
     navLinks.forEach(link => {
         const linkPath = new URL(link.href).pathname;
         if (linkPath === currentPath) {
-            link.classList.add('text-ai-blue', 'font-semibold');
+            link.classList.add('text-ai-secondary', 'font-semibold');
         }
     });
 });

@@ -2,9 +2,11 @@
 
 /* Custom color variables */
 :root {
-  --ai-blue: #1e40af;
-  --ai-light: #3b82f6;
-  --ai-dark: #1e3a8a;
+  --ai-primary: #000000;    /* Black */
+  --ai-secondary: #fbbf24;  /* Yellow */
+  --ai-accent: #f59e0b;     /* Darker yellow for hover states */
+  --ai-light: #ffffff;      /* White */
+  --ai-dark: #1f2937;       /* Dark gray for text */
 }
 
 /* Smooth scrolling for the entire page */
@@ -40,8 +42,8 @@ main section {
 
 /* Enhanced button styles */
 .btn-primary {
-  background: linear-gradient(135deg, var(--ai-blue), var(--ai-light));
-  color: white;
+  background: linear-gradient(135deg, var(--ai-primary), var(--ai-dark));
+  color: var(--ai-secondary);
   padding: 12px 24px;
   border-radius: 8px;
   font-weight: 600;
@@ -54,12 +56,14 @@ main section {
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 25px rgba(30, 64, 175, 0.3);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  background: var(--ai-secondary);
+  color: var(--ai-primary);
 }
 
 .btn-secondary {
-  border: 2px solid white;
-  color: white;
+  border: 2px solid var(--ai-secondary);
+  color: var(--ai-secondary);
   padding: 10px 22px;
   border-radius: 8px;
   font-weight: 600;
@@ -71,8 +75,8 @@ main section {
 }
 
 .btn-secondary:hover {
-  background: white;
-  color: var(--ai-blue);
+  background: var(--ai-secondary);
+  color: var(--ai-primary);
   transform: translateY(-2px);
 }
 
@@ -88,11 +92,11 @@ main section {
 
 /* Custom gradient backgrounds */
 .gradient-bg {
-  background: linear-gradient(135deg, var(--ai-blue), var(--ai-light));
+  background: linear-gradient(135deg, var(--ai-primary), var(--ai-dark));
 }
 
 .gradient-text {
-  background: linear-gradient(135deg, var(--ai-blue), var(--ai-light));
+  background: linear-gradient(135deg, var(--ai-primary), var(--ai-secondary));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -109,8 +113,8 @@ main section {
 
 .form-input:focus {
   outline: none;
-  border-color: var(--ai-blue);
-  box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.1);
+  border-color: var(--ai-secondary);
+  box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.1);
 }
 
 /* Navigation enhancements */
@@ -119,26 +123,26 @@ nav a {
   transition: color 0.3s ease;
 }
 
-nav a:not(.bg-ai-blue):hover::after {
+nav a:not(.bg-black):hover::after {
   content: '';
   position: absolute;
   width: 100%;
   height: 2px;
   bottom: -4px;
   left: 0;
-  background-color: var(--ai-blue);
+  background-color: var(--ai-secondary);
   transform: scaleX(1);
   transition: transform 0.3s ease;
 }
 
-nav a:not(.bg-ai-blue)::after {
+nav a:not(.bg-black)::after {
   content: '';
   position: absolute;
   width: 100%;
   height: 2px;
   bottom: -4px;
   left: 0;
-  background-color: var(--ai-blue);
+  background-color: var(--ai-secondary);
   transform: scaleX(0);
   transition: transform 0.3s ease;
 }
@@ -196,12 +200,12 @@ nav a:not(.bg-ai-blue)::after {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--ai-blue);
+  background: var(--ai-secondary);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--ai-dark);
+  background: var(--ai-accent);
 }
 
 /* Print styles */
@@ -231,7 +235,7 @@ nav a:not(.bg-ai-blue)::after {
 
 /* Focus styles for better accessibility */
 *:focus {
-  outline: 2px solid var(--ai-blue);
+  outline: 2px solid var(--ai-secondary);
   outline-offset: 2px;
 }
 

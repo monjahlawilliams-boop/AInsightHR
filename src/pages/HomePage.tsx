@@ -2,21 +2,21 @@ export const HomePage = () => {
   return (
     <main>
       {/* Hero Section */}
-      <section class="bg-gradient-to-r from-ai-blue to-ai-light text-white py-20">
+      <section class="bg-gradient-to-r from-black to-gray-900 text-white py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 class="text-4xl md:text-6xl font-bold mb-6">
             Transform Your Workplace with 
-            <span class="text-yellow-300"> AI-Powered HR</span>
+            <span class="text-ai-secondary"> AI-Powered HR</span>
           </h1>
-          <p class="text-xl md:text-2xl mb-8 text-blue-100">
+          <p class="text-xl md:text-2xl mb-8 text-gray-200">
             AInsight helps companies leverage cutting-edge AI tools to create more efficient workplaces, 
             deliver comprehensive HR solutions, and scale sustainably for long-term growth.
           </p>
           <div class="space-x-4">
-            <a href="/services" class="bg-white text-ai-blue px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+            <a href="/services" class="bg-ai-secondary text-black px-8 py-3 rounded-lg font-semibold hover:bg-ai-accent transition-colors">
               Explore Services
             </a>
-            <a href="/contact" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-ai-blue transition-colors">
+            <a href="/contact" class="border-2 border-ai-secondary text-ai-secondary px-8 py-3 rounded-lg font-semibold hover:bg-ai-secondary hover:text-black transition-colors">
               Get Started
             </a>
           </div>
@@ -36,9 +36,9 @@ export const HomePage = () => {
           </div>
           
           <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div class="text-center p-8 bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow">
-              <div class="w-16 h-16 bg-ai-blue rounded-full flex items-center justify-center mx-auto mb-6">
-                <i class="fas fa-robot text-white text-2xl"></i>
+            <div class="text-center p-8 bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow border border-gray-200">
+              <div class="w-16 h-16 bg-black rounded-full flex items-center justify-center mx-auto mb-6 border-2 border-ai-secondary">
+                <i class="fas fa-robot text-ai-secondary text-2xl"></i>
               </div>
               <h3 class="text-xl font-semibold text-gray-900 mb-4">AI Implementation</h3>
               <p class="text-gray-600">
@@ -46,9 +46,9 @@ export const HomePage = () => {
               </p>
             </div>
 
-            <div class="text-center p-8 bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow">
-              <div class="w-16 h-16 bg-ai-blue rounded-full flex items-center justify-center mx-auto mb-6">
-                <i class="fas fa-users text-white text-2xl"></i>
+            <div class="text-center p-8 bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow border border-gray-200">
+              <div class="w-16 h-16 bg-black rounded-full flex items-center justify-center mx-auto mb-6 border-2 border-ai-secondary">
+                <i class="fas fa-users text-ai-secondary text-2xl"></i>
               </div>
               <h3 class="text-xl font-semibold text-gray-900 mb-4">HR Excellence</h3>
               <p class="text-gray-600">
@@ -56,9 +56,9 @@ export const HomePage = () => {
               </p>
             </div>
 
-            <div class="text-center p-8 bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow">
-              <div class="w-16 h-16 bg-ai-blue rounded-full flex items-center justify-center mx-auto mb-6">
-                <i class="fas fa-chart-line text-white text-2xl"></i>
+            <div class="text-center p-8 bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow border border-gray-200">
+              <div class="w-16 h-16 bg-black rounded-full flex items-center justify-center mx-auto mb-6 border-2 border-ai-secondary">
+                <i class="fas fa-chart-line text-ai-secondary text-2xl"></i>
               </div>
               <h3 class="text-xl font-semibold text-gray-900 mb-4">Data-Driven Insights</h3>
               <p class="text-gray-600">
@@ -82,33 +82,33 @@ export const HomePage = () => {
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div class="bg-white p-6 rounded-lg shadow-md">
-              <i class="fas fa-cogs text-ai-blue text-3xl mb-4"></i>
+            <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
+              <i class="fas fa-cogs text-black text-3xl mb-4"></i>
               <h3 class="font-semibold text-gray-900 mb-2">Workflow Automation</h3>
               <p class="text-gray-600 text-sm">Streamline processes with intelligent automation solutions.</p>
             </div>
 
-            <div class="bg-white p-6 rounded-lg shadow-md">
-              <i class="fas fa-user-tie text-ai-blue text-3xl mb-4"></i>
+            <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
+              <i class="fas fa-user-tie text-black text-3xl mb-4"></i>
               <h3 class="font-semibold text-gray-900 mb-2">Talent Acquisition</h3>
               <p class="text-gray-600 text-sm">AI-enhanced recruitment and candidate screening processes.</p>
             </div>
 
-            <div class="bg-white p-6 rounded-lg shadow-md">
-              <i class="fas fa-graduation-cap text-ai-blue text-3xl mb-4"></i>
+            <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
+              <i class="fas fa-graduation-cap text-black text-3xl mb-4"></i>
               <h3 class="font-semibold text-gray-900 mb-2">Employee Training</h3>
               <p class="text-gray-600 text-sm">Personalized learning paths powered by artificial intelligence.</p>
             </div>
 
-            <div class="bg-white p-6 rounded-lg shadow-md">
-              <i class="fas fa-rocket text-ai-blue text-3xl mb-4"></i>
+            <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
+              <i class="fas fa-rocket text-black text-3xl mb-4"></i>
               <h3 class="font-semibold text-gray-900 mb-2">Business Scaling</h3>
               <p class="text-gray-600 text-sm">Strategic solutions to help your business grow efficiently and sustainably.</p>
             </div>
           </div>
 
           <div class="text-center mt-12">
-            <a href="/services" class="bg-ai-blue text-white px-8 py-3 rounded-lg font-semibold hover:bg-ai-dark transition-colors">
+            <a href="/services" class="bg-black text-ai-secondary px-8 py-3 rounded-lg font-semibold hover:bg-gray-800 transition-colors border-2 border-ai-secondary">
               View All Services
             </a>
           </div>
@@ -116,15 +116,15 @@ export const HomePage = () => {
       </section>
 
       {/* CTA Section */}
-      <section class="bg-ai-blue text-white py-16">
+      <section class="bg-black text-white py-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 class="text-3xl md:text-4xl font-bold mb-4">
             Ready to Transform Your Workplace?
           </h2>
-          <p class="text-xl mb-8 text-blue-100">
+          <p class="text-xl mb-8 text-gray-200">
             Let's discuss how AInsight can help your company leverage AI for better HR outcomes.
           </p>
-          <a href="/contact" class="bg-white text-ai-blue px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+          <a href="/contact" class="bg-ai-secondary text-black px-8 py-3 rounded-lg font-semibold hover:bg-ai-accent transition-colors">
             Schedule a Consultation
           </a>
         </div>

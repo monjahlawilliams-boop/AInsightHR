@@ -2,10 +2,10 @@ export const ContactPage = () => {
   return (
     <main>
       {/* Hero Section */}
-      <section class="bg-gradient-to-r from-ai-blue to-ai-light text-white py-16">
+      <section class="bg-gradient-to-r from-black to-gray-900 text-white py-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 class="text-4xl md:text-5xl font-bold mb-6">Contact AInsight</h1>
-          <p class="text-xl text-blue-100 max-w-3xl mx-auto">
+          <p class="text-xl text-gray-200 max-w-3xl mx-auto">
             Ready to transform your workplace with AI? Get in touch with our experts today.
           </p>
         </div>
@@ -27,7 +27,7 @@ export const ContactPage = () => {
                     id="name" 
                     name="name" 
                     required 
-                    class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-ai-blue focus:border-ai-blue transition-colors"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-ai-secondary focus:border-ai-secondary transition-colors"
                     placeholder="Enter your full name"
                   />
                 </div>
@@ -39,7 +39,7 @@ export const ContactPage = () => {
                     id="email" 
                     name="email" 
                     required 
-                    class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-ai-blue focus:border-ai-blue transition-colors"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-ai-secondary focus:border-ai-secondary transition-colors"
                     placeholder="Enter your email address"
                   />
                 </div>
@@ -50,7 +50,7 @@ export const ContactPage = () => {
                     type="text" 
                     id="company" 
                     name="company" 
-                    class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-ai-blue focus:border-ai-blue transition-colors"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-ai-secondary focus:border-ai-secondary transition-colors"
                     placeholder="Enter your company name"
                   />
                 </div>
@@ -60,7 +60,7 @@ export const ContactPage = () => {
                   <select 
                     id="service" 
                     name="service" 
-                    class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-ai-blue focus:border-ai-blue transition-colors"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-ai-secondary focus:border-ai-secondary transition-colors"
                   >
                     <option value="">Select a service</option>
                     <option value="ai-implementation">AI Implementation</option>
@@ -81,14 +81,14 @@ export const ContactPage = () => {
                     name="message" 
                     rows="5" 
                     required 
-                    class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-ai-blue focus:border-ai-blue transition-colors"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-ai-secondary focus:border-ai-secondary transition-colors"
                     placeholder="Tell us about your needs and how we can help..."
                   ></textarea>
                 </div>
 
                 <button 
                   type="submit" 
-                  class="w-full bg-ai-blue text-white py-3 px-6 rounded-md font-semibold hover:bg-ai-dark transition-colors focus:ring-2 focus:ring-ai-blue focus:ring-offset-2"
+                  class="w-full bg-black text-ai-secondary py-3 px-6 rounded-md font-semibold hover:bg-gray-800 transition-colors focus:ring-2 focus:ring-ai-secondary focus:ring-offset-2 border-2 border-ai-secondary"
                 >
                   <i class="fas fa-paper-plane mr-2"></i>
                   Send Message
@@ -100,13 +100,13 @@ export const ContactPage = () => {
 
             {/* Contact Information */}
             <div class="space-y-8">
-              <div class="bg-gray-100 p-8 rounded-xl">
+              <div class="bg-gray-100 p-8 rounded-xl border border-gray-200">
                 <h3 class="text-xl font-bold text-gray-900 mb-6">Get in Touch</h3>
                 
                 <div class="space-y-4">
                   <div class="flex items-center">
-                    <div class="w-12 h-12 bg-ai-blue rounded-lg flex items-center justify-center mr-4">
-                      <i class="fas fa-envelope text-white"></i>
+                    <div class="w-12 h-12 bg-black rounded-lg flex items-center justify-center mr-4 border border-ai-secondary">
+                      <i class="fas fa-envelope text-ai-secondary"></i>
                     </div>
                     <div>
                       <h4 class="font-semibold text-gray-900">Email</h4>
@@ -115,8 +115,8 @@ export const ContactPage = () => {
                   </div>
 
                   <div class="flex items-center">
-                    <div class="w-12 h-12 bg-ai-blue rounded-lg flex items-center justify-center mr-4">
-                      <i class="fas fa-phone text-white"></i>
+                    <div class="w-12 h-12 bg-black rounded-lg flex items-center justify-center mr-4 border border-ai-secondary">
+                      <i class="fas fa-phone text-ai-secondary"></i>
                     </div>
                     <div>
                       <h4 class="font-semibold text-gray-900">Phone</h4>
@@ -125,8 +125,8 @@ export const ContactPage = () => {
                   </div>
 
                   <div class="flex items-center">
-                    <div class="w-12 h-12 bg-ai-blue rounded-lg flex items-center justify-center mr-4">
-                      <i class="fas fa-map-marker-alt text-white"></i>
+                    <div class="w-12 h-12 bg-black rounded-lg flex items-center justify-center mr-4 border border-ai-secondary">
+                      <i class="fas fa-map-marker-alt text-ai-secondary"></i>
                     </div>
                     <div>
                       <h4 class="font-semibold text-gray-900">Office</h4>
@@ -135,8 +135,8 @@ export const ContactPage = () => {
                   </div>
 
                   <div class="flex items-center">
-                    <div class="w-12 h-12 bg-ai-blue rounded-lg flex items-center justify-center mr-4">
-                      <i class="fas fa-clock text-white"></i>
+                    <div class="w-12 h-12 bg-black rounded-lg flex items-center justify-center mr-4 border border-ai-secondary">
+                      <i class="fas fa-clock text-ai-secondary"></i>
                     </div>
                     <div>
                       <h4 class="font-semibold text-gray-900">Business Hours</h4>
@@ -147,7 +147,7 @@ export const ContactPage = () => {
               </div>
 
               {/* Why Choose Us */}
-              <div class="bg-white p-8 rounded-xl shadow-lg">
+              <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200">
                 <h3 class="text-xl font-bold text-gray-900 mb-6">Why Choose AInsight?</h3>
                 
                 <div class="space-y-4">
@@ -186,7 +186,7 @@ export const ContactPage = () => {
               </div>
 
               {/* Quick Links */}
-              <div class="bg-ai-blue text-white p-8 rounded-xl">
+              <div class="bg-black text-white p-8 rounded-xl border-2 border-ai-secondary">
                 <h3 class="text-xl font-bold mb-6">Quick Actions</h3>
                 
                 <div class="space-y-3">
@@ -218,22 +218,22 @@ export const ContactPage = () => {
           </div>
 
           <div class="space-y-6">
-            <div class="bg-white p-6 rounded-lg shadow-md">
+            <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
               <h3 class="font-semibold text-gray-900 mb-2">How long does AI implementation typically take?</h3>
               <p class="text-gray-600">Implementation timelines vary based on project scope, but most initiatives are completed within 3-6 months. We provide detailed project timelines during our initial consultation.</p>
             </div>
 
-            <div class="bg-white p-6 rounded-lg shadow-md">
+            <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
               <h3 class="font-semibold text-gray-900 mb-2">Do you work with companies of all sizes?</h3>
               <p class="text-gray-600">Yes, we serve organizations from startups to Fortune 500 companies. Our solutions are scalable and can be customized for businesses of any size.</p>
             </div>
 
-            <div class="bg-white p-6 rounded-lg shadow-md">
+            <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
               <h3 class="font-semibold text-gray-900 mb-2">What industries do you specialize in?</h3>
               <p class="text-gray-600">While our solutions are industry-agnostic, we have particular expertise in technology, healthcare, finance, manufacturing, and professional services.</p>
             </div>
 
-            <div class="bg-white p-6 rounded-lg shadow-md">
+            <div class="bg-white p-6 rounded-lg shadow-md border border-gray-200">
               <h3 class="font-semibold text-gray-900 mb-2">How do you ensure data security and privacy?</h3>
               <p class="text-gray-600">We follow industry best practices for data security, including encryption, secure access controls, and compliance with relevant regulations like GDPR and CCPA.</p>
             </div>
