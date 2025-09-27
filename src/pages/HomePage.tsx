@@ -9,8 +9,8 @@ export const HomePage = () => {
             <span class="text-yellow-300"> AI-Powered HR</span>
           </h1>
           <p class="text-xl md:text-2xl mb-8 text-blue-100">
-            AInsight helps companies leverage cutting-edge AI tools to create more efficient workplaces 
-            and deliver comprehensive HR solutions that drive growth.
+            AInsight helps companies leverage cutting-edge AI tools to create more efficient workplaces, 
+            deliver comprehensive HR solutions, and scale sustainably for long-term growth.
           </p>
           <div class="space-x-4">
             <a href="/services" class="bg-white text-ai-blue px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
@@ -101,9 +101,9 @@ export const HomePage = () => {
             </div>
 
             <div class="bg-white p-6 rounded-lg shadow-md">
-              <i class="fas fa-bullseye text-ai-blue text-3xl mb-4"></i>
-              <h3 class="font-semibold text-gray-900 mb-2">Performance Analytics</h3>
-              <p class="text-gray-600 text-sm">Measure and optimize employee performance with data insights.</p>
+              <i class="fas fa-rocket text-ai-blue text-3xl mb-4"></i>
+              <h3 class="font-semibold text-gray-900 mb-2">Business Scaling</h3>
+              <p class="text-gray-600 text-sm">Strategic solutions to help your business grow efficiently and sustainably.</p>
             </div>
           </div>
 

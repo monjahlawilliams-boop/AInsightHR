@@ -58,6 +58,7 @@ export const renderer = jsxRenderer(({ children }) => {
                 <h3 class="font-semibold mb-4">Services</h3>
                 <ul class="space-y-2 text-gray-400">
                   <li>AI Implementation</li>
+                  <li>Business Scaling</li>
                   <li>HR Consulting</li>
                   <li>Workflow Optimization</li>
                   <li>Employee Training</li>

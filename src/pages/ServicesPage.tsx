@@ -209,6 +209,186 @@ export const ServicesPage = () => {
         </div>
       </section>
 
+      {/* Business Scaling Services Section */}
+      <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">
+              <i class="fas fa-rocket text-ai-blue mr-3"></i>
+              Business Scaling Services
+            </h2>
+            <p class="text-xl text-gray-600">
+              Strategic solutions to help your business grow efficiently and sustainably
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white p-8 rounded-xl shadow-lg">
+              <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-ai-blue rounded-lg flex items-center justify-center mr-4">
+                  <i class="fas fa-expand-arrows-alt text-white"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900">Scalable Infrastructure Design</h3>
+              </div>
+              <p class="text-gray-600 mb-4">
+                Build robust systems and processes that grow with your business. We design scalable HR infrastructure that supports expansion without compromising efficiency or quality.
+              </p>
+              <ul class="text-gray-600 space-y-2">
+                <li><i class="fas fa-check text-green-500 mr-2"></i>Scalable organizational structures</li>
+                <li><i class="fas fa-check text-green-500 mr-2"></i>Process standardization frameworks</li>
+                <li><i class="fas fa-check text-green-500 mr-2"></i>Technology stack optimization</li>
+                <li><i class="fas fa-check text-green-500 mr-2"></i>Multi-location coordination systems</li>
+              </ul>
+            </div>
+
+            <div class="bg-white p-8 rounded-xl shadow-lg">
+              <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-ai-blue rounded-lg flex items-center justify-center mr-4">
+                  <i class="fas fa-users-cog text-white"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900">Rapid Team Expansion</h3>
+              </div>
+              <p class="text-gray-600 mb-4">
+                Scale your team quickly and effectively with AI-powered recruitment and onboarding processes that maintain quality while accelerating growth.
+              </p>
+              <ul class="text-gray-600 space-y-2">
+                <li><i class="fas fa-check text-green-500 mr-2"></i>Bulk recruitment strategies</li>
+                <li><i class="fas fa-check text-green-500 mr-2"></i>Automated onboarding pipelines</li>
+                <li><i class="fas fa-check text-green-500 mr-2"></i>Skills-based team composition</li>
+                <li><i class="fas fa-check text-green-500 mr-2"></i>Remote workforce integration</li>
+              </ul>
+            </div>
+
+            <div class="bg-white p-8 rounded-xl shadow-lg">
+              <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-ai-blue rounded-lg flex items-center justify-center mr-4">
+                  <i class="fas fa-chart-area text-white"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900">Growth Analytics & Planning</h3>
+              </div>
+              <p class="text-gray-600 mb-4">
+                Make data-driven scaling decisions with predictive analytics and workforce planning tools that anticipate your needs and optimize resource allocation.
+              </p>
+              <ul class="text-gray-600 space-y-2">
+                <li><i class="fas fa-check text-green-500 mr-2"></i>Workforce demand forecasting</li>
+                <li><i class="fas fa-check text-green-500 mr-2"></i>Resource allocation optimization</li>
+                <li><i class="fas fa-check text-green-500 mr-2"></i>Growth trajectory modeling</li>
+                <li><i class="fas fa-check text-green-500 mr-2"></i>ROI tracking and optimization</li>
+              </ul>
+            </div>
+
+            <div class="bg-white p-8 rounded-xl shadow-lg">
+              <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-ai-blue rounded-lg flex items-center justify-center mr-4">
+                  <i class="fas fa-sitemap text-white"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900">Operational Excellence</h3>
+              </div>
+              <p class="text-gray-600 mb-4">
+                Streamline operations to maintain quality and efficiency as you scale. Implement systems that ensure consistent performance across all levels of growth.
+              </p>
+              <ul class="text-gray-600 space-y-2">
+                <li><i class="fas fa-check text-green-500 mr-2"></i>Standard operating procedures</li>
+                <li><i class="fas fa-check text-green-500 mr-2"></i>Quality assurance frameworks</li>
+                <li><i class="fas fa-check text-green-500 mr-2"></i>Performance monitoring systems</li>
+                <li><i class="fas fa-check text-green-500 mr-2"></i>Continuous improvement processes</li>
+              </ul>
+            </div>
+          </div>
+
+          {/* Scaling Challenges We Solve */}
+          <div class="mt-16">
+            <div class="text-center mb-12">
+              <h3 class="text-2xl font-bold text-gray-900 mb-4">Scaling Challenges We Solve</h3>
+              <p class="text-lg text-gray-600">Common obstacles businesses face during growth and how we address them</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div class="bg-red-50 border-l-4 border-red-400 p-6 rounded-r-lg">
+                <div class="flex items-center mb-3">
+                  <i class="fas fa-exclamation-triangle text-red-400 mr-3"></i>
+                  <h4 class="font-semibold text-gray-900">Hiring Bottlenecks</h4>
+                </div>
+                <p class="text-gray-600 text-sm mb-2">Traditional recruitment can't keep pace with rapid growth needs.</p>
+                <p class="text-green-600 text-sm font-medium">✓ AI-powered bulk recruitment and automated screening</p>
+              </div>
+
+              <div class="bg-red-50 border-l-4 border-red-400 p-6 rounded-r-lg">
+                <div class="flex items-center mb-3">
+                  <i class="fas fa-exclamation-triangle text-red-400 mr-3"></i>
+                  <h4 class="font-semibold text-gray-900">Process Breakdown</h4>
+                </div>
+                <p class="text-gray-600 text-sm mb-2">Manual processes become inefficient and error-prone at scale.</p>
+                <p class="text-green-600 text-sm font-medium">✓ Automated workflow design and process optimization</p>
+              </div>
+
+              <div class="bg-red-50 border-l-4 border-red-400 p-6 rounded-r-lg">
+                <div class="flex items-center mb-3">
+                  <i class="fas fa-exclamation-triangle text-red-400 mr-3"></i>
+                  <h4 class="font-semibold text-gray-900">Culture Dilution</h4>
+                </div>
+                <p class="text-gray-600 text-sm mb-2">Company culture weakens as teams grow and become distributed.</p>
+                <p class="text-green-600 text-sm font-medium">✓ Culture preservation frameworks and engagement systems</p>
+              </div>
+
+              <div class="bg-red-50 border-l-4 border-red-400 p-6 rounded-r-lg">
+                <div class="flex items-center mb-3">
+                  <i class="fas fa-exclamation-triangle text-red-400 mr-3"></i>
+                  <h4 class="font-semibold text-gray-900">Communication Gaps</h4>
+                </div>
+                <p class="text-gray-600 text-sm mb-2">Information silos form as organizational complexity increases.</p>
+                <p class="text-green-600 text-sm font-medium">✓ AI-enhanced communication platforms and knowledge systems</p>
+              </div>
+
+              <div class="bg-red-50 border-l-4 border-red-400 p-6 rounded-r-lg">
+                <div class="flex items-center mb-3">
+                  <i class="fas fa-exclamation-triangle text-red-400 mr-3"></i>
+                  <h4 class="font-semibold text-gray-900">Quality Control</h4>
+                </div>
+                <p class="text-gray-600 text-sm mb-2">Maintaining standards becomes difficult with rapid expansion.</p>
+                <p class="text-green-600 text-sm font-medium">✓ Automated quality assurance and monitoring systems</p>
+              </div>
+
+              <div class="bg-red-50 border-l-4 border-red-400 p-6 rounded-r-lg">
+                <div class="flex items-center mb-3">
+                  <i class="fas fa-exclamation-triangle text-red-400 mr-3"></i>
+                  <h4 class="font-semibold text-gray-900">Resource Planning</h4>
+                </div>
+                <p class="text-gray-600 text-sm mb-2">Difficulty predicting and planning for future resource needs.</p>
+                <p class="text-green-600 text-sm font-medium">✓ Predictive analytics and workforce planning tools</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Scaling Success Metrics */}
+          <div class="mt-16 bg-ai-blue text-white p-8 rounded-xl">
+            <div class="text-center mb-8">
+              <h3 class="text-2xl font-bold mb-4">Scaling Success Metrics</h3>
+              <p class="text-blue-100">Key performance indicators we help you achieve during growth phases</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div class="text-center">
+                <div class="text-3xl font-bold text-yellow-300 mb-2">50%</div>
+                <div class="text-sm text-blue-100">Faster hiring with AI recruitment</div>
+              </div>
+              <div class="text-center">
+                <div class="text-3xl font-bold text-yellow-300 mb-2">80%</div>
+                <div class="text-sm text-blue-100">Reduction in manual processes</div>
+              </div>
+              <div class="text-center">
+                <div class="text-3xl font-bold text-yellow-300 mb-2">3x</div>
+                <div class="text-sm text-blue-100">Improvement in team productivity</div>
+              </div>
+              <div class="text-center">
+                <div class="text-3xl font-bold text-yellow-300 mb-2">95%</div>
+                <div class="text-sm text-blue-100">Employee satisfaction retention during growth</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Process Section */}
       <section class="py-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

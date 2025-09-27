@@ -64,6 +64,7 @@ export const ContactPage = () => {
                   >
                     <option value="">Select a service</option>
                     <option value="ai-implementation">AI Implementation</option>
+                    <option value="business-scaling">Business Scaling</option>
                     <option value="hr-consulting">HR Consulting</option>
                     <option value="workflow-automation">Workflow Automation</option>
                     <option value="talent-acquisition">Talent Acquisition</option>
